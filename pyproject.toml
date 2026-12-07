@@ -8,6 +8,7 @@ dependencies = [
     "streamlit>=1.35.0,<2",
     "Pillow>=10.0",
     "tensorflow==2.20.0",
+    "keras==3.15.0",
     "keras-hub==0.31.0",
     "spacy",
 ]
